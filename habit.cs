@@ -18,6 +18,6 @@ class Program
         if (english == "yes") completed++;
         if (coding == "yes") completed++;
 
-        Console.WriteLine("Cfinal habbits " + completed + "/3");
+        Console.WriteLine("final habbits " + completed + "/3");
     }
 }
