@@ -1,4 +1,6 @@
-# Täglicher Gewohnheits-Tracker
+
+# Deutsch
+## Täglicher Gewohnheits-Tracker
 
 Eine einfache C#-Konsolenanwendung zur Überprüfung deiner täglichen Lern- und Arbeitsziele.
 
@@ -13,11 +15,12 @@ Eine einfache C#-Konsolenanwendung zur Überprüfung deiner täglichen Lern- und
 
 
 
-# Daily Habit Tracker
+# English
+## Daily Habit Tracker
 
 A simple C# console application to track your daily study and work goals.
 
-## Features
+### Features
 - Prompts for the completion status of German, English, and Coding tasks (`yes`/`no`).
 - Calculates the total completed tasks and displays the final score as `X/3`.
 
@@ -27,11 +30,13 @@ A simple C# console application to track your daily study and work goals.
 3. View your daily result.
 
 
-# Günlük Alışkanlık Takipçisi
+
+# Türkçe
+## Günlük Alışkanlık Takipçisi
 
 Günlük çalışma ve öğrenme hedeflerini kontrol etmek için basit bir C# konsol uygulaması.
 
-## Özellikler
+### Özellikler
 - Almanca, İngilizce ve Kodlama görevlerinin tamamlanma durumunu sorar (`yes`/`no`).
 - Tamamlanan toplam görev sayısını hesaplar ve sonucu `X/3` olarak ekrana yazdırır.
 
