@@ -1,5 +1,5 @@
 
-# Deutsch
+# Deutsch.
 ## Täglicher Gewohnheits-Tracker
 
 Eine einfache C#-Konsolenanwendung zur Überprüfung deiner täglichen Lern- und Arbeitsziele.
@@ -15,7 +15,7 @@ Eine einfache C#-Konsolenanwendung zur Überprüfung deiner täglichen Lern- und
 
 
 
-# English
+# English.
 ## Daily Habit Tracker
 
 A simple C# console application to track your daily study and work goals.
